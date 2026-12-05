@@ -231,6 +231,25 @@ check "install.sh uses a GitHub CLI already installed and keeps no copy" "$CASE_
   '[[ ! -e "$CASE_DIR/zurg/bin/gh" ]]' \
   '[[ ! -s "$CASE_DIR/curl.log" ]]'
 
+# --- sponsor links -----------------------------------------------------------
+
+# 2026-12-05: gatekeeper keeps ?ref= for 30 days and copies it into the Stripe
+# checkout, so a sponsorship bought from an installer's no-access error says
+# which installer sent the buyer. Every gatekeeper URL an installer prints
+# carries its own ref; an untagged one is a sale nobody can attribute.
+sponsor_ref_case() {
+  local script=$1 ref=$2 urls
+  new_case
+  urls=$(grep -o 'https://gatekeeper\.debridmediamanager\.com[^ "]*' "$ROOT/public/$script")
+  CASE_OUT=$urls
+  check "$script tags every gatekeeper link with ?ref=$ref" "$urls" \
+    '[[ -n "$CASE_OUT" ]]' \
+    '! grep -vqxF "https://gatekeeper.debridmediamanager.com/?ref='"$ref"'" <<<"$CASE_OUT"'
+}
+sponsor_ref_case install.sh zurg/install
+sponsor_ref_case install-docker.sh zurg/install-docker
+sponsor_ref_case install.ps1 zurg/install-windows
+
 printf '\n'
 if ((failures > 0)); then
   printf '%d of %d failed\n' "$failures" "$cases"
