@@ -4,6 +4,8 @@ on:
     branches: [main]
     paths:
       - 'public/**'
+      - 'functions/**'
+      - 'wrangler.toml'
       - 'i18n/*.py'
       - 'i18n/*.sh'
       - '.github/workflows/publish.yml'

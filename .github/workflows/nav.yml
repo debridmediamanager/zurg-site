@@ -5,6 +5,8 @@ on:
       - 'public/**.html'
       - 'tests/nav-consistency.py'
       - 'tests/private-links.py'
+      - 'functions/**'
+      - 'tests/android-function.test.mjs'
       - '.github/workflows/nav.yml'
   pull_request:
   workflow_dispatch:
@@ -18,3 +20,5 @@ jobs:
         run: python3 tests/nav-consistency.py
       - name: Links into the private repository offer a way to get access
         run: python3 tests/private-links.py
+      - name: The Android download function serves only the public app files
+        run: node --test tests/android-function.test.mjs

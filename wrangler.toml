@@ -1,0 +1,11 @@
+# Read by `wrangler pages deploy` (deploy.sh and .github/workflows/publish.yml).
+# It replaces the bindings set in the dashboard, which had none on 2026-12-10.
+name = "zurg"
+pages_build_output_dir = "dist"
+compatibility_date = "2026-08-29"
+
+# zurg+rex Android app files, uploaded by zurg's nightly; served by
+# functions/android/[file].js at /android/<file>.
+[[r2_buckets]]
+binding = "ANDROID"
+bucket_name = "zurg-android"
