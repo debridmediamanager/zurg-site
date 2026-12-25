@@ -13,7 +13,7 @@ zurg is self-hosted and runs on Linux and macOS and Windows and Docker and Andro
 
 ## Set it up
 
-- [Free public release for Real-Debrid](https://github.com/debridmediamanager/zurg-public): Downloads and source of the free release.
+- [Free public release for Real-Debrid](https://github.com/debridmediamanager/zurg-public): The free build with its setup and releases.
 - [Install zurg](https://notes.debridmediamanager.com/zurg/setup/index.md): Linux and macOS and Windows and Docker and Unraid.
 - [Mount Real-Debrid as a drive](https://notes.debridmediamanager.com/zurg/guides/mount-real-debrid.md): With the free release.
 - [Real-Debrid in Plex](https://notes.debridmediamanager.com/guides/real-debrid-plex.md): With Plex Media Server or with rex.
