@@ -1,0 +1,30 @@
+# zurg
+
+> zurg puts every debrid account and Usenet in one folder. Plex and Jellyfin and Emby read it like a normal drive and Infuse reads it over WebDAV. Files stream when you press play. Nothing downloads first.
+
+zurg is self-hosted and runs on Linux and macOS and Windows and Docker and Android. It supports Real-Debrid and TorBox and AllDebrid and Premiumize and Debrid-Link and Offcloud and Usenet. The free public release covers Real-Debrid. The nightly builds that add the other providers and Usenet are for sponsors.
+
+## This site
+
+- [zurg](https://zurg.debridmediamanager.com/): What zurg does and what each build covers.
+- [Download](https://zurg.debridmediamanager.com/download): Sponsor nightlies for every platform and the Docker command.
+- [zurg+rex for Android](https://zurg.debridmediamanager.com/android): Run a Plex server on your phone or TV. Free to download. Running it needs zurg 2.0 sponsor access.
+- [Jellyfin plugins](https://zurg.debridmediamanager.com/jellyfin/): Seven plugins for Jellyfin 12 that need no mount.
+
+## Set it up
+
+- [Free public release for Real-Debrid](https://github.com/debridmediamanager/zurg-public): Downloads and source of the free release.
+- [Install zurg](https://notes.debridmediamanager.com/zurg/setup/index.md): Linux and macOS and Windows and Docker and Unraid.
+- [Mount Real-Debrid as a drive](https://notes.debridmediamanager.com/zurg/guides/mount-real-debrid.md): With the free release.
+- [Real-Debrid in Plex](https://notes.debridmediamanager.com/guides/real-debrid-plex.md): With Plex Media Server or with rex.
+- [TorBox with Jellyfin](https://notes.debridmediamanager.com/zurg/guides/torbox-jellyfin.md): With the plugin or a shared folder.
+- [Stream Usenet in Plex](https://notes.debridmediamanager.com/zurg/guides/usenet-plex.md): Without downloading the release first.
+- [Sonarr and Radarr](https://notes.debridmediamanager.com/zurg/guides/sonarr-radarr-fetch.md): The three ways to connect them.
+- [Every config option](https://notes.debridmediamanager.com/zurg/reference/config.md): The config.yml reference.
+- [All docs](https://notes.debridmediamanager.com/llms.txt): Every guide for DMM and zurg and rex as Markdown.
+
+## Related
+
+- [Debrid Media Manager](https://debridmediamanager.com/): The web app that finds and adds releases.
+- [rex](https://rex.debridmediamanager.com/): A media server for every Plex app that owns no files.
+- [Sponsor](https://gatekeeper.debridmediamanager.com/): Get access to the nightly builds.
