@@ -151,7 +151,7 @@
 
   /* hero */
   .hero { display: grid; grid-template-columns: minmax(0,1fr); gap: 40px; padding-top: clamp(40px, 5vw, 58px); }
-  @media (min-width: 1000px) { .hero { grid-template-columns: minmax(0,1fr) 480px; gap: 64px; align-items: start; } }
+  @media (min-width: 1000px) { .hero { grid-template-columns: minmax(0,1fr) 480px; gap: 64px; align-items: center; } }
   .hero-copy { display: flex; flex-direction: column; gap: 20px; }
   .hero-copy .lede { max-width: 540px; }
   .hero-cta { display: flex; flex-wrap: wrap; gap: 12px; }
@@ -239,6 +239,7 @@
   .qs { display: grid; grid-template-columns: minmax(0,1fr); gap: 32px; align-items: start; }
   @media (min-width: 960px) { .qs { grid-template-columns: 380px minmax(0,1fr); gap: 56px; } }
   pre { margin: 0; padding: 24px; font-family: var(--code); font-size: 12.5px; line-height: 1.95; color: var(--soft); overflow-x: auto; -webkit-overflow-scrolling: touch; }
+  .qs pre { white-space: pre-wrap; overflow-wrap: anywhere; }
   pre .c1 { color: var(--green); } pre .c2 { color: var(--amber); } pre .c3 { color: var(--rose); } pre .c4 { color: var(--accent); } pre .c5 { color: var(--faint); }
 
   /* screenshots */
@@ -322,7 +323,7 @@ pre { max-width: 100%; font-size: 14px; }
   .nav { flex-wrap: nowrap; padding-block: 16px; gap: 28px; }
   .nav-links { flex: 1 1 auto; order: 0; justify-content: flex-end; gap: 18px; }
   .nav-links a { white-space: nowrap; }
-  .hero { grid-template-columns: minmax(0, 1.12fr) minmax(0, 1fr); gap: 48px; align-items: start; }
+  .hero { grid-template-columns: minmax(0, 1.12fr) minmax(0, 1fr); gap: 48px; align-items: center; }
 }
 @media (max-width: 600px) {
   :root { --pad: 20px; }
@@ -362,7 +363,7 @@ pre { max-width: 100%; font-size: 14px; }
 .dl-more summary { min-height: 44px; padding: 10px 0; cursor: pointer; color: var(--muted); }
 .dl-more .dl-list { margin-top: 8px; }
 .dl-copy { display: flex; align-items: stretch; margin: 10px 0 18px; border: 1px solid var(--border); border-radius: 10px; background: #0b1118; overflow: hidden; }
-.dl-copy pre { flex: 1; min-width: 0; margin: 0; padding: 12px 16px; overflow-x: auto; font: 13px/1.6 var(--code); color: #bce0f6; white-space: pre; }
+.dl-copy pre { flex: 1; min-width: 0; margin: 0; padding: 12px 16px; overflow-x: auto; font: 13px/1.6 var(--code); color: #bce0f6; white-space: pre-wrap; overflow-wrap: anywhere; }
 .dl-copy button { flex: none; min-width: 72px; min-height: 44px; padding: 0 16px; border: 0; border-left: 1px solid var(--border); background: rgba(255,255,255,.05); color: var(--text); font: 600 14px var(--sans); cursor: pointer; }
 .dl-copy button:hover { background: rgba(85,186,255,.14); }
 .guide-content section > h3 { font-size: 17px; margin: 24px 0 10px; }

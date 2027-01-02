@@ -81,8 +81,13 @@ MEASURE = r"""(() => {
   const navigation = [...document.querySelectorAll('header nav a')].filter(visible);
   const brokenImages = [...document.images].filter(visible).filter(el => el.complete && !el.naturalWidth).map(el => el.src);
   const badScrollers = [...document.querySelectorAll('.tscroll, pre')].filter(visible).filter(el => el.scrollWidth > el.clientWidth + 1 && el.tabIndex < 0).map(identify);
+  // Side-by-side columns: the hero picture sits level with its text, and no Setup column trails far past the other.
+  const beside = [...document.querySelectorAll('.hero, .qs')].filter(visible).map(el => [el, ...[...el.children].slice(0, 2).map(c => c.getBoundingClientRect())]).filter(([, a, b]) => b && b.left >= a.right);
+  const end = (el, r) => Math.max(...[...el.children].filter(visible).map(c => c.getBoundingClientRect().bottom), r.top);
+  const uneven = beside.filter(([el, a, b]) => el.matches('.hero') ? Math.abs((a.top + a.bottom - b.top - b.bottom) / 2) > 8 : Math.abs(end(el.children[0], a) - b.bottom) > 320).map(([el]) => identify(el));
+  const cutCommands = [...document.querySelectorAll('.dl-copy pre, .qs pre')].filter(visible).filter(el => el.scrollWidth > el.clientWidth + 1).map(identify);
   const heading = document.querySelector('h1');
-  return {width, scrollWidth: document.documentElement.scrollWidth, overflow, smallText, smallControls, navigation: navigation.length, brokenImages, badScrollers, heading: heading?.textContent.trim() ?? null, main: !!document.querySelector('main')};
+  return {width, scrollWidth: document.documentElement.scrollWidth, overflow, smallText, smallControls, navigation: navigation.length, brokenImages, badScrollers, uneven, cutCommands, heading: heading?.textContent.trim() ?? null, main: !!document.querySelector('main')};
 })()"""
 
 
@@ -95,7 +100,7 @@ def main():
     parser.add_argument('--sweep', action='store_true', help='Measure every 40px from 320 through 2560')
     args = parser.parse_args()
     fixture = json.loads((Path(__file__).parent / 'fixtures/layout-before.json').read_text())
-    routes = list(dict.fromkeys(case['route'] for case in fixture['cases']))
+    routes = list(dict.fromkeys([*(case['route'] for case in fixture['cases']), '/download.html']))
     widths = sorted(set(case['width'] for case in fixture['cases']) | {360, 390, 430, 600, 1280, 1920})
     if args.sweep:
         widths = sorted(set(widths) | set(range(320, 2561, 40)))
@@ -114,6 +119,7 @@ def main():
                     record['scrollWidth'] <= record['width'] + 1,
                     not record['overflow'], not record['smallText'], not record['smallControls'],
                     record['navigation'] > 0, not record['brokenImages'], not record['badScrollers'],
+                    not record['uneven'], not record['cutCommands'],
                     record['main'], bool(record['heading']),
                 ])
                 records.append(record)
