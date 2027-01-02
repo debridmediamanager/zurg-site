@@ -400,7 +400,6 @@
 "e99826d17be7c2dd8f7c": "zurgと<a href=\"https://rex.debridmediamanager.com/\">rex</a>、そして<a href=\"https://debridmediamanager.com/\">Debrid Media Manager</a>は<a href=\"https://github.com/yowmamasita/\">yowmamasita</a>が作っています。開発者は一人で、空き時間に開発しています。毎晩のアクセスはカードまたはGitHub Sponsors、Patreonによるスポンサーシップで提供されており、それがホスティング費用をまかなっています。",
 "eb27e27ac3a7153c5607": "最新ビルド <code id=\"tag\"></code>",
 "eb62a8e982f4e5d7f6fd": "<span class=\"br\">├──</span><span class=\"nm\" style=\"color:var(--violet)\">__alldebrid__/</span><span style=\"color:var(--soft)\">14</span>",
-"eb857ba3130553154655": "\n              <a class=\"chip\" href=\"https://notes.debridmediamanager.com/zurg/guides/plex/\">Plex</a>\n              <a class=\"chip\" href=\"https://notes.debridmediamanager.com/zurg/guides/jellyfin/\">Jellyfin</a>\n              <a class=\"chip\" href=\"https://notes.debridmediamanager.com/zurg/guides/sonarr-radarr/\">Sonarr and Radarr</a>\n              <a class=\"chip\" href=\"https://notes.debridmediamanager.com/zurg/guides/usenet/\">Usenet</a>\n              <a class=\"chip\" href=\"https://notes.debridmediamanager.com/zurg/setup/linux/\">Linux</a>\n              <a class=\"chip\" href=\"https://notes.debridmediamanager.com/zurg/setup/docker/\">Docker</a>\n              <a class=\"chip\" href=\"https://notes.debridmediamanager.com/zurg/setup/macos/\">macOS</a>\n              <a class=\"chip\" href=\"https://notes.debridmediamanager.com/zurg/setup/windows/\">Windows</a>\n            ",
 "ec22a88634131678046d": "または1つのコマンドでインストール",
 "ecf2dfc95f97353f0976": "Plezy アプリで表示されている同じ4本のオープンな映画です。",
 "ed233d1ca90aefd22dcf": "Usenet",
@@ -436,6 +435,7 @@
 "fccff5576493c6f506c2": "家の中の他のデバイスで視聴する",
 "fd602f65919ee8e9e152": "Windows のインストールコマンドをコピー",
 "fe0c2722a3119da4c8ae": "Linux",
+"fee2b26a50e3f0f514e8": "\n            <a class=\"chip\" href=\"https://notes.debridmediamanager.com/zurg/guides/plex/\">Plex</a>\n            <a class=\"chip\" href=\"https://notes.debridmediamanager.com/zurg/guides/jellyfin/\">Jellyfin</a>\n            <a class=\"chip\" href=\"https://notes.debridmediamanager.com/zurg/guides/sonarr-radarr/\">Sonarr と Radarr</a>\n            <a class=\"chip\" href=\"https://notes.debridmediamanager.com/zurg/guides/usenet/\">Usenet</a>\n            <a class=\"chip\" href=\"https://notes.debridmediamanager.com/zurg/setup/linux/\">Linux</a>\n            <a class=\"chip\" href=\"https://notes.debridmediamanager.com/zurg/setup/docker/\">Docker</a>\n            <a class=\"chip\" href=\"https://notes.debridmediamanager.com/zurg/setup/macos/\">macOS</a>\n            <a class=\"chip\" href=\"https://notes.debridmediamanager.com/zurg/setup/windows/\">Windows</a>\n          ",
 "ff8adc02234fdc150f2c": "フッターナビゲーション",
 "ff94793a19dd619b4e1a": "ダウンロードしたAPKを開き、その提供元からのインストールを許可してください。AndroidまたはPlay Protectから、サイドロードの確認を求められることがあります。",
 "ff9914f78dcff7357792": "公開版をダウンロード"
